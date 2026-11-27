@@ -1,0 +1,34 @@
+﻿drug,strain,prob_before,prob_after,delta,rank_before,rank_after
+Metformin,Parabacteroides merdae,0.01,0.01,0.0,1,1
+Metformin,Bilophila wadsworthia,0.007777777777777777,0.007777777777777777,0.0,2,2
+Metformin,Parabacteroides distasonis,0.006666666666666667,0.006666666666666667,0.0,3,3
+Metformin,Fusobacterium nucleatum subsp. Nucleatum,0.0033333333333333335,0.0033333333333333335,0.0,6,6
+Metformin,Clostridium saccharolyticum,0.0033333333333333335,0.0033333333333333335,0.0,6,6
+Metformin,Coprococcus comes,0.0033333333333333335,0.0033333333333333335,0.0,6,6
+Metformin,Eggerthella lenta,0.0033333333333333335,0.0033333333333333335,0.0,6,6
+Metformin,Lactobacillus paracasei,0.0033333333333333335,0.0033333333333333335,0.0,6,6
+Metformin,Akkermansia muciniphila,0.0,0.0,0.0,21,21
+Metformin,Bifidobacterium adolescentis,0.0,0.0,0.0,21,21
+Metformin,Bacteroides xylanisolvens,0.0,0.0,0.0,21,21
+Metformin,Bacteroides vulgatus,0.0,0.0,0.0,21,21
+Metformin,Bacteroides caccae,0.0,0.0,0.0,21,21
+Metformin,Bacteroides uniformis,0.0,0.0,0.0,21,21
+Metformin,Bacteroides fragilis nontoxigenic,0.0,0.0,0.0,21,21
+Metformin,Bacteroides ovatus,0.0,0.0,0.0,21,21
+Metformin,Bacteroides thetaiotaomicron,0.0,0.0,0.0,21,21
+Metformin,Collinsella aerofaciens,0.0,0.0,0.0,21,21
+Metformin,Clostridium perfringens,0.0,0.0,0.0,21,21
+Metformin,Blautia obeum,0.0,0.0,0.0,21,21
+Metformin,Clostridium difficile,0.0,0.0,0.0,21,21
+Metformin,Bifidobacterium longum subsp. Longum,0.0,0.0,0.0,21,21
+Metformin,Escherichia coli IAI1,0.0,0.0,0.0,21,21
+Metformin,Eubacterium eligens,0.0,0.0,0.0,21,21
+Metformin,Dorea formicigenerans,0.0,0.0,0.0,21,21
+Metformin,Odoribacter splanchnicus,0.0,0.0,0.0,21,21
+Metformin,Eubacterium rectale,0.0,0.0,0.0,21,21
+Metformin,Roseburia hominis,0.0,0.0,0.0,21,21
+Metformin,Roseburia intestinalis,0.0,0.0,0.0,21,21
+Metformin,Ruminococcus torques,0.0,0.0,0.0,21,21
+Metformin,Streptococcus parasanguinis,0.0,0.0,0.0,21,21
+Metformin,Streptococcus salivarius,0.0,0.0,0.0,21,21
+Metformin,Veillonella parvula,0.0,0.0,0.0,21,21

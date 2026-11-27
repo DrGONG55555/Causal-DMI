@@ -1,0 +1,10 @@
+﻿source,scale,evidence_grade,type,role_in_benchmark
+Maier et al. Nature 2018,1197药×40菌，41519 interaction，p<0.01二分类,A,体外实验,训练主集
+Algavi & Borenstein Nat Commun 2023,92药理描述符+148 KEGG通路特征，RF，三场景,A,方法学参考,基础模型复现
+本室 GK 大鼠 16S,Con/Mod/Pos/LWDH 各6例，24样本,A,湿实验实测,外部验证集
+MicrobeTCM Pharmacol Res 2024,419文献、171病、725菌、1468方、1032药材、15780成分,B,中医药特色数据库,实体/关系对齐
+gutMGene NAR 2022 / v2.0,人1331/鼠2349条 菌-代谢物-靶基因,B,中医药特色数据库,代谢物-宿主基因层
+gutDBase 2026,175数据集、15类肠病、宿主转录组+微生物,B,疾病多组学数据库,疾病层对齐
+MASI,1051药、119中药、806菌,B,中药-菌数据库,跨库对齐
+DrugBank/PubChem,SMILES、理化性质,A,化学结构源,药物特征
+KEGG,通路-KO映射、参考基因组KO,B,功能注释源,微生物特征

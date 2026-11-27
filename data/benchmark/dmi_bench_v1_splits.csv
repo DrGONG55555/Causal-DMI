@@ -1,0 +1,4 @@
+﻿split,leakage_control,tests
+随机10折分层,同一药物-菌对不跨集合,已知药/菌的新互作
+留一菌种 GroupKFold10,菌株整体留出,对新菌泛化
+留一药物 GroupKFold10,药物整体留出,对新药泛化

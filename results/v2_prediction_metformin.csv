@@ -1,0 +1,34 @@
+﻿drug,strain,prob_迭代前模型,rank_迭代前模型,prob_迭代1_MicrobeTCM,rank_迭代1_MicrobeTCM,prob_迭代2_加gutMGene,rank_迭代2_加gutMGene,delta_iter2_minus_before
+Metformin,Parabacteroides merdae,0.01,1,0.01,1,0.013333333333333334,1,0.003333333333333334
+Metformin,Parabacteroides distasonis,0.006666666666666667,3,0.006666666666666667,2,0.01,2,0.003333333333333333
+Metformin,Odoribacter splanchnicus,0.0,21,0.0,19,0.006666666666666667,3,0.006666666666666667
+Metformin,Lactobacillus paracasei,0.0033333333333333335,6,0.0033333333333333335,4,0.006666666666666667,3,0.0033333333333333335
+Metformin,Coprococcus comes,0.0033333333333333335,6,0.0,19,0.0033333333333333335,6,0.0
+Metformin,Bilophila wadsworthia,0.007777777777777777,2,0.0,19,0.0033333333333333335,6,-0.004444444444444444
+Metformin,Collinsella aerofaciens,0.0,21,0.0,19,0.0033333333333333335,6,0.0033333333333333335
+Metformin,Eubacterium eligens,0.0,21,0.0,19,0.0033333333333333335,6,0.0033333333333333335
+Metformin,Akkermansia muciniphila,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bifidobacterium adolescentis,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides xylanisolvens,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides vulgatus,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides caccae,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides uniformis,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides fragilis nontoxigenic,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides ovatus,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bacteroides thetaiotaomicron,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Clostridium perfringens,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Clostridium saccharolyticum,0.0033333333333333335,6,0.0,19,0.0,21,-0.0033333333333333335
+Metformin,Blautia obeum,0.0,21,0.0033333333333333335,4,0.0,21,0.0
+Metformin,Clostridium difficile,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Bifidobacterium longum subsp. Longum,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Eggerthella lenta,0.0033333333333333335,6,0.0,19,0.0,21,-0.0033333333333333335
+Metformin,Escherichia coli IAI1,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Dorea formicigenerans,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Eubacterium rectale,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Fusobacterium nucleatum subsp. Nucleatum,0.0033333333333333335,6,0.0,19,0.0,21,-0.0033333333333333335
+Metformin,Roseburia hominis,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Roseburia intestinalis,0.0,21,0.0033333333333333335,4,0.0,21,0.0
+Metformin,Ruminococcus torques,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Streptococcus parasanguinis,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Streptococcus salivarius,0.0,21,0.0,19,0.0,21,0.0
+Metformin,Veillonella parvula,0.0,21,0.0,19,0.0,21,0.0

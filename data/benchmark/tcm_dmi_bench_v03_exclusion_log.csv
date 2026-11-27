@@ -1,0 +1,168 @@
+﻿triplet_id,head,relation,tail,evidence_grade,source,reason
+T033588,DRUG:Metformin hydrochloride,inhibits,MIC:Akkermansia muciniphila (NT5021),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033589,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides caccae (NT5050),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033590,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides fragilis (ET) (NT5033),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033591,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides fragilis (NT) (NT5003),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033592,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides ovatus (NT5054),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033593,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides thetaiotaomicron (NT5004),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033594,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides uniformis (NT5002),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033595,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides vulgatus (NT5001),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033596,DRUG:Metformin hydrochloride,inhibits,MIC:Bacteroides xylanisolvens (NT5064),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033597,DRUG:Metformin hydrochloride,inhibits,MIC:Bifidobacterium adolescentis (NT5022),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033598,DRUG:Metformin hydrochloride,inhibits,MIC:Bifidobacterium longum (NT5028),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033599,DRUG:Metformin hydrochloride,inhibits,MIC:Bilophila wadsworthia (NT5036),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033600,DRUG:Metformin hydrochloride,inhibits,MIC:Blautia obeum (NT5069),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033601,DRUG:Metformin hydrochloride,inhibits,MIC:Clostridium bolteae (NT5026),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033602,DRUG:Metformin hydrochloride,inhibits,MIC:Clostridium difficile (NT5083),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033603,DRUG:Metformin hydrochloride,inhibits,MIC:Clostridium perfringens (NT5032),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033604,DRUG:Metformin hydrochloride,inhibits,MIC:Clostridium ramosum (NT5006),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033605,DRUG:Metformin hydrochloride,inhibits,MIC:Clostridium saccharolyticum (NT5037),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033606,DRUG:Metformin hydrochloride,inhibits,MIC:Collinsella aerofaciens (NT5073),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033607,DRUG:Metformin hydrochloride,inhibits,MIC:Coprococcus comes (NT5048),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033608,DRUG:Metformin hydrochloride,inhibits,MIC:Dorea formicigenerans (NT5076),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033609,DRUG:Metformin hydrochloride,inhibits,MIC:Eggerthella lenta (NT5024),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033610,DRUG:Metformin hydrochloride,inhibits,MIC:Escherichia coli ED1a (NT5078),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033611,DRUG:Metformin hydrochloride,inhibits,MIC:Escherichia coli IAI1 (NT5077),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033612,DRUG:Metformin hydrochloride,inhibits,MIC:Eubacterium eligens (NT5075),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033613,DRUG:Metformin hydrochloride,inhibits,MIC:Eubacterium rectale (NT5009),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033614,DRUG:Metformin hydrochloride,inhibits,MIC:Fusobacterium nucleatum (NT5025),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033615,DRUG:Metformin hydrochloride,inhibits,MIC:Lactobacillus paracasei (NT5042),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033616,DRUG:Metformin hydrochloride,inhibits,MIC:Odoribacter splanchnicus (NT5081),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033617,DRUG:Metformin hydrochloride,inhibits,MIC:Parabacteroides distasonis (NT5074),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033618,DRUG:Metformin hydrochloride,inhibits,MIC:Parabacteroides merdae (NT5071),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033619,DRUG:Metformin hydrochloride,inhibits,MIC:Prevotella copri (NT5019),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033620,DRUG:Metformin hydrochloride,inhibits,MIC:Roseburia hominis (NT5079),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033621,DRUG:Metformin hydrochloride,inhibits,MIC:Roseburia intestinalis (NT5011),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033622,DRUG:Metformin hydrochloride,inhibits,MIC:Ruminococcus bromii (NT5045),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033623,DRUG:Metformin hydrochloride,inhibits,MIC:Ruminococcus gnavus (NT5046),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033624,DRUG:Metformin hydrochloride,inhibits,MIC:Ruminococcus torques (NT5047),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033625,DRUG:Metformin hydrochloride,inhibits,MIC:Streptococcus parasanguinis (NT5072),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033626,DRUG:Metformin hydrochloride,inhibits,MIC:Streptococcus salivarius (NT5038),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T033627,DRUG:Metformin hydrochloride,inhibits,MIC:Veillonella parvula (NT5017),A,Maier et al. Nature 2018 Supplementary Table 3a,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047825,FORMULA:LWDH,LWDH_enriches,MIC:g__Lactobacillus,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047826,FORMULA:LWDH,LWDH_rescues,MIC:g__Lactobacillus,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047827,DRUG:Metformin,Metformin_enriches,MIC:g__Lactobacillus,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047828,FORMULA:LWDH,LWDH_enriches,MIC:g__Allobaculum,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047829,FORMULA:LWDH,LWDH_rescues,MIC:g__Allobaculum,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047830,DRUG:Metformin,Metformin_enriches,MIC:g__Allobaculum,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047831,FORMULA:LWDH,LWDH_enriches,MIC:g__Ruminococcus_2,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047832,FORMULA:LWDH,LWDH_rescues,MIC:g__Ruminococcus_2,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047833,DRUG:Metformin,Metformin_enriches,MIC:g__Ruminococcus_2,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047834,FORMULA:LWDH,LWDH_enriches,MIC:g__DNF00809,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047835,FORMULA:LWDH,LWDH_rescues,MIC:g__DNF00809,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047836,DRUG:Metformin,Metformin_enriches,MIC:g__DNF00809,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047837,FORMULA:LWDH,LWDH_enriches,MIC:g__Akkermansia,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047838,FORMULA:LWDH,LWDH_rescues,MIC:g__Akkermansia,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047839,DRUG:Metformin,Metformin_enriches,MIC:g__Akkermansia,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047840,FORMULA:LWDH,LWDH_enriches,MIC:g__Helicobacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047841,FORMULA:LWDH,LWDH_rescues,MIC:g__Helicobacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047842,DRUG:Metformin,Metformin_enriches,MIC:g__Helicobacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047843,FORMULA:LWDH,LWDH_enriches,MIC:g__Bacteroides,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047844,FORMULA:LWDH,LWDH_rescues,MIC:g__Bacteroides,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047845,DRUG:Metformin,Metformin_enriches,MIC:g__Bacteroides,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047846,FORMULA:LWDH,LWDH_enriches,MIC:g__Ruminiclostridium_9,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047847,FORMULA:LWDH,LWDH_rescues,MIC:g__Ruminiclostridium_9,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047848,DRUG:Metformin,Metformin_enriches,MIC:g__Ruminiclostridium_9,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047849,FORMULA:LWDH,LWDH_enriches,MIC:g__Quinella,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047850,FORMULA:LWDH,LWDH_rescues,MIC:g__Quinella,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047851,DRUG:Metformin,Metformin_enriches,MIC:g__Quinella,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047852,FORMULA:LWDH,LWDH_enriches,MIC:g__Prevotellaceae_NK3B31_group,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047853,FORMULA:LWDH,LWDH_rescues,MIC:g__Prevotellaceae_NK3B31_group,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047854,DRUG:Metformin,Metformin_enriches,MIC:g__Prevotellaceae_NK3B31_group,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047855,FORMULA:LWDH,LWDH_enriches,MIC:g__Oscillibacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047856,FORMULA:LWDH,LWDH_rescues,MIC:g__Oscillibacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047857,DRUG:Metformin,Metformin_enriches,MIC:g__Oscillibacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047858,FORMULA:LWDH,LWDH_enriches,MIC:g__Parasutterella,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047859,FORMULA:LWDH,LWDH_rescues,MIC:g__Parasutterella,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047860,DRUG:Metformin,Metformin_enriches,MIC:g__Parasutterella,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047861,FORMULA:LWDH,LWDH_enriches,MIC:g__Fusicatenibacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047862,FORMULA:LWDH,LWDH_rescues,MIC:g__Fusicatenibacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047863,DRUG:Metformin,Metformin_enriches,MIC:g__Fusicatenibacter,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047864,FORMULA:LWDH,LWDH_enriches,MIC:g__Clostridium,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047865,FORMULA:LWDH,LWDH_rescues,MIC:g__Clostridium,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047866,DRUG:Metformin,Metformin_enriches,MIC:g__Clostridium,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047867,FORMULA:LWDH,LWDH_enriches,MIC:g__Prevotellaceae_UCG-001,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047868,FORMULA:LWDH,LWDH_rescues,MIC:g__Prevotellaceae_UCG-001,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047869,DRUG:Metformin,Metformin_enriches,MIC:g__Prevotellaceae_UCG-001,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047870,FORMULA:LWDH,LWDH_enriches,MIC:g__Faecalibacterium,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047871,FORMULA:LWDH,LWDH_rescues,MIC:g__Faecalibacterium,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047872,DRUG:Metformin,Metformin_enriches,MIC:g__Faecalibacterium,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047873,FORMULA:LWDH,LWDH_enriches,MIC:g__Roseburia,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047874,FORMULA:LWDH,LWDH_rescues,MIC:g__Roseburia,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047875,DRUG:Metformin,Metformin_enriches,MIC:g__Roseburia,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047876,FORMULA:LWDH,LWDH_enriches,MIC:g__Ruminococcus_1,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047877,FORMULA:LWDH,LWDH_rescues,MIC:g__Ruminococcus_1,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047878,DRUG:Metformin,Metformin_enriches,MIC:g__Ruminococcus_1,A,本室 GK 大鼠 16S（n=6/组），任务1复核统计,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047879,FORMULA:LWDH,modulates,MIC:g__Lactobacillus,B,本室16S+已发表机制,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047880,FORMULA:LWDH,modulates,MIC:g__Allobaculum,B,本室16S,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047881,FORMULA:LWDH,modulates,MIC:g__Ruminococcus_2,B,本室16S,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047882,FORMULA:LWDH,modulates,MIC:g__Akkermansia,B,本室16S（方向存疑，需菌株分辨）,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047883,FORMULA:LWDH,modulates,MIC:g__Bacteroides,B,本室16S,含本室 GK 大鼠 16S 实测数据，按用户要求不纳入数据集
+T047896,COMP:morroniside,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047897,COMP:morroniside,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047898,COMP:morroniside,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047899,COMP:morroniside,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047900,COMP:morroniside,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047901,COMP:loganin,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047902,COMP:loganin,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047903,COMP:loganin,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047904,COMP:loganin,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047905,COMP:loganin,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047906,COMP:paeoniflorin,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047907,COMP:paeoniflorin,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047908,COMP:paeoniflorin,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047909,COMP:paeoniflorin,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047910,COMP:paeoniflorin,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047911,COMP:paeonol,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047912,COMP:paeonol,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047913,COMP:paeonol,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047914,COMP:paeonol,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047915,COMP:paeonol,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047916,COMP:catalpol,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047917,COMP:catalpol,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047918,COMP:catalpol,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047919,COMP:catalpol,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047920,COMP:catalpol,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047921,COMP:rehmannioside D,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047922,COMP:rehmannioside D,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047923,COMP:rehmannioside D,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047924,COMP:rehmannioside D,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047925,COMP:rehmannioside D,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047926,COMP:loganic acid,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047927,COMP:loganic acid,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047928,COMP:loganic acid,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047929,COMP:loganic acid,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047930,COMP:loganic acid,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047931,COMP:albiflorin,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047932,COMP:albiflorin,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047933,COMP:albiflorin,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047934,COMP:albiflorin,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047935,COMP:albiflorin,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047936,COMP:gallic acid,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047937,COMP:gallic acid,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047938,COMP:gallic acid,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047939,COMP:gallic acid,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047940,COMP:gallic acid,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047941,COMP:quercetin,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047942,COMP:quercetin,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047943,COMP:quercetin,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047944,COMP:quercetin,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047945,COMP:quercetin,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047946,COMP:kaempferol,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047947,COMP:kaempferol,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047948,COMP:kaempferol,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047949,COMP:kaempferol,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047950,COMP:kaempferol,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047951,COMP:paeonoside,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047952,COMP:paeonoside,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047953,COMP:paeonoside,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047954,COMP:paeonoside,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047955,COMP:paeonoside,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047956,COMP:sucrose,projected_from_formula,MIC:g__Lactobacillus,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047957,COMP:sucrose,projected_from_formula,MIC:g__Allobaculum,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047958,COMP:sucrose,projected_from_formula,MIC:g__Akkermansia,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047959,COMP:sucrose,projected_from_formula,MIC:g__Bacteroides,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047960,COMP:sucrose,projected_from_formula,MIC:g__Ruminococcus_2,D,方剂级证据向单体成分的平均场投影（seed）,D 级方剂→单体投影，菌名派生自本室实验候选清单，非独立公开证据
+T047884,COMP:morroniside,associated_with,MIC:g__Lactobacillus,C,MicrobeTCM/文献机制链,尾节点来自本室实验候选菌清单，为避免循环论证一并剔除
+T047885,COMP:loganin,associated_with,MIC:g__Akkermansia,C,MicrobeTCM/文献机制链,尾节点来自本室实验候选菌清单，为避免循环论证一并剔除
+T047886,COMP:paeoniflorin,associated_with,MIC:g__Bacteroides,C,MicrobeTCM/文献机制链,尾节点来自本室实验候选菌清单，为避免循环论证一并剔除

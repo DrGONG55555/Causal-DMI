@@ -1,0 +1,8 @@
+{
+  "purpose": "gutMGene 作为独立外部验证数据集：检验模型预测菌是否具有更丰富的独立机制证据",
+  "leakage_control": "仅用未接触 gutMGene 的迭代前模型与迭代1_MicrobeTCM；迭代2模型因以gutMGene为训练特征被排除",
+  "matching": "种级严格匹配（33株中20株有种级记录）；属级33/33全命中无区分力，不作主分析",
+  "n_species_hit": 20,
+  "n_candidates": 33,
+  "interpretation": "Top-K 预测菌的种级机制证据命中率与条目数若显著高于背景，则支持预测清单的生物学可追溯性；该验证只针对关联层面，不涉及丰度方向，也不构成疗效因果确证。"
+}

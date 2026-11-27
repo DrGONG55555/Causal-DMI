@@ -1,0 +1,31 @@
+﻿drug,rank,strain,n_records,n_causal,n_gene,n_metab,n_human,n_mouse,hit_species
+LWDH,1,Collinsella aerofaciens,4,1,1,3,3,1,True
+LWDH,1,Roseburia intestinalis,20,19,8,12,2,18,True
+LWDH,3,Bacteroides uniformis,3,3,0,3,2,1,True
+LWDH,4,Eubacterium rectale,0,0,0,0,0,0,False
+LWDH,4,Clostridium perfringens,2,2,0,2,2,0,True
+LWDH,6,Bacteroides vulgatus,0,0,0,0,0,0,False
+LWDH,7,Coprococcus comes,1,1,0,1,0,1,True
+LWDH,9,Streptococcus parasanguinis,0,0,0,0,0,0,False
+LWDH,9,Bifidobacterium longum subsp. Longum,0,0,0,0,0,0,False
+LWDH,9,Odoribacter splanchnicus,2,2,0,2,0,2,True
+LWDH,11,Eggerthella lenta,12,9,3,9,9,3,True
+LWDH,12,Bacteroides ovatus,8,8,0,8,3,5,True
+LWDH,13,Roseburia hominis,4,3,1,3,1,3,True
+LWDH,14,Blautia obeum,1,1,0,1,1,0,True
+LWDH,16,Streptococcus salivarius,8,8,7,1,8,0,True
+Metformin,1,Parabacteroides merdae,0,0,0,0,0,0,False
+Metformin,2,Bilophila wadsworthia,4,1,0,4,3,1,True
+Metformin,3,Parabacteroides distasonis,35,29,18,17,7,28,True
+Metformin,6,Lactobacillus paracasei,0,0,0,0,0,0,False
+Metformin,6,Coprococcus comes,1,1,0,1,0,1,True
+Metformin,6,Fusobacterium nucleatum subsp. Nucleatum,0,0,0,0,0,0,False
+Metformin,6,Eggerthella lenta,12,9,3,9,9,3,True
+Metformin,6,Clostridium saccharolyticum,0,0,0,0,0,0,False
+Metformin,21,Akkermansia muciniphila,112,106,101,11,15,97,True
+Metformin,21,Bifidobacterium adolescentis,11,9,2,9,8,3,True
+Metformin,21,Bacteroides xylanisolvens,5,3,0,5,0,5,True
+Metformin,21,Bacteroides vulgatus,0,0,0,0,0,0,False
+Metformin,21,Bacteroides caccae,9,8,1,8,4,5,True
+Metformin,21,Odoribacter splanchnicus,2,2,0,2,0,2,True
+Metformin,21,Collinsella aerofaciens,4,1,1,3,3,1,True

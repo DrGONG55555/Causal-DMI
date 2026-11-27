@@ -1,0 +1,7 @@
+﻿param,value
+最优n_estimators,400
+最优max_depth,None
+最优min_samples_leaf,1
+最优max_features,sqrt
+CV_ROC均值,0.9791493974913917
+CV_PR均值,0.9126348242289897

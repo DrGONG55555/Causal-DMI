@@ -1,0 +1,67 @@
+{
+ "n_smiles": 1182,
+ "n_described": 1182,
+ "failed": [
+  [
+   "Spiramycin",
+   "no SMILES"
+  ],
+  [
+   "Clomiphene citrate (Z,E)",
+   "no SMILES"
+  ],
+  [
+   "Ivermectin",
+   "no SMILES"
+  ],
+  [
+   "Mebhydroline 1,5-naphtalenedisulfonate",
+   "no SMILES"
+  ],
+  [
+   "Ziprasidone  Hydrochloride",
+   "no SMILES"
+  ],
+  [
+   "(-)-Eseroline fumarate salt",
+   "no SMILES"
+  ],
+  [
+   "Butylscopolammonium (n-) bromide",
+   "no SMILES"
+  ],
+  [
+   "Hydroxytacrine maleate (R,S)",
+   "no SMILES"
+  ],
+  [
+   "Propylthiouracil",
+   "no SMILES"
+  ],
+  [
+   "Piracetam",
+   "no SMILES"
+  ],
+  [
+   "Diphenhydramine hydrochloride",
+   "no SMILES"
+  ],
+  [
+   "Metoprolol-(+,-) (+)-tartrate salt",
+   "no SMILES"
+  ],
+  [
+   "Tyloxapol",
+   "no SMILES"
+  ],
+  [
+   "Morpholinoethylamino-3-benzocyclohepta-(5,6-c)-pyridazine dihydrochloride",
+   "no SMILES"
+  ],
+  [
+   "DO 897/99",
+   "no SMILES"
+  ]
+ ],
+ "n_nan_cells": 81
+}

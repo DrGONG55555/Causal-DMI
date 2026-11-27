@@ -1,0 +1,6 @@
+﻿model,venue,task,data,protocol,roc,pr,comparable,note
+Algavi & Borenstein 2023,Nat Commun 14:3614,体外生长抑制(实验标签),1197药×40菌,三场景CV,0.972 / 0.966 / 0.913,0.907 / 0.880 / 0.739,是：同任务同特征,RF+RDKit92+KEGG148；本研究基础RF复现基线
+GCNATMDA 2024,Sci Rep 14:22327,二元关联(随机负样本),MDAD/aBioFilm/DrugVirus,5折CV×5次,0.9659 (MDAD),0.9301 (MDAD),否：任务与负样本不同,GCN+GAT；论文未报告留药/留菌场景
+VAE-GANMDA 2025,Artif Intell Med 103198,二元关联(随机负样本),公开MDA基准,未明确三场景,0.9724,0.9635,否：任务与负样本不同,VAE+GAN+k-means++负采样；AUC高部分源于随机负样本更易分
+DHCLHAM 2025,Front Microbiol 16:1657431,二元关联(随机负样本),aBioFilm等,未明确三场景,0.9861 (aBioFilm),0.9833 (aBioFilm),否：任务与负样本不同,双超图对比学习；未报告体外抑制实验标签验证
+本研究 Causal-DMI,本稿,体外生长抑制(实验标签),1182药×33菌(4836阳性),三场景CV+因果,0.9815 / 0.9742 / 0.9141,0.9218 / 0.8887 / 0.7110,是：同任务同特征,额外提供AIPW净效应权重+DR-learner CATE+跨场景可追溯性

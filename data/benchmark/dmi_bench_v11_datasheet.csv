@@ -1,0 +1,9 @@
+﻿source,scale,evidence_grade,type,role_in_benchmark,publicly_available,access_note
+Maier et al. Nature 2018,1197药×40菌，校正p<0.01二分类,A,体外筛选,监督训练主集,是,公开补充表3a
+MicrobeTCM (Pharmacol Res 2024),官方 171 病/725 菌/1468 方/1032 药材/15780 成分；本次静态 JSON 全量导出：56887 验证行 + 56121 预测行,B,中医药数据库,B 级药物-微生物关联先验；不作监督标签；本室数据 0 条,是,已通过 browse 页前端静态 JSON 全量获取；调试接口 /api/index/download 仍为 404，改用 static/AllData.json 等
+gutMGene (NAR 2022; v2.0),人1331/鼠2349条菌-代谢物-靶基因关系,B,中医药特色数据库,代谢物-宿主基因层先验,是,旧下载地址超时；纳入论文可核查代表条目
+gutDBase (NAR 2026),175数据集/15类肠病；宿主转录组+微生物,B,疾病多组学数据库,疾病-菌层先验,是,官网仅交互检索；纳入论文可核查代表条目
+MASI (NAR 2021),11752互作；119草药物质/914草药互作；806菌,B,中药-菌数据库,草药-菌先验,是,官网不可达；纳入论文可核查代表条目
+公开文献机制链,SCFA-GPR43/41-GLP-1；二甲双胍-Akkermansia；小檗碱-Blautia,C,文献,机制一致性约束,是,非本室数据
+本室 GK 大鼠 16S,Con/Mod/Pos/LWDH 各6例,-,本室实验,不入库；冻结模型后盲法验证,否,用户明确要求不纳入数据集
+MicrobeTCM parsed clean tables,drug 2786 / microbe 825 / association 1141509 / unique pair 379753,B,公开数据库解析,药物、微生物、关联三张规范表,是,data/external_db/microbetcm_clean/；含 validated 与 forecast 分层

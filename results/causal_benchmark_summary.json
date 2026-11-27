@@ -1,0 +1,11 @@
+{
+  "n": 3000,
+  "p_confounders": 60,
+  "ate_true": 1.0203541100752718,
+  "rmse_cate_rlearner": 0.3104820879439767,
+  "corr_cate_rlearner": 0.9752795447668435,
+  "smd_max_before": 0.4810719183507643,
+  "smd_max_after_iptw": 0.2538718386058367,
+  "ehat_min": 0.2123918237562457,
+  "ehat_max": 0.7520764099810952
+}
